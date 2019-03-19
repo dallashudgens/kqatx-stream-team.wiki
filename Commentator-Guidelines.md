@@ -1,0 +1,1 @@
+The main purpose of our stream is to support the community and their play. We aim to record games for learning, reviewing, and improving our play. 
